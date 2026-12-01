@@ -96,7 +96,7 @@ Di tabel `users`, password disimpan dalam dua kolom:
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/USERNAMEKAMU/login-secure.git
+git clone https://github.com/MingKhem/login-secure.git
 cd login-secure
 
 # 2. Pasang dependensi
