@@ -169,21 +169,3 @@ login-secure/
 │   └── dashboard.blade.php
 └── routes/web.php
 ```
-
-## ⚠️ Catatan Keamanan
-
-- Pada sistem produksi, password cukup disimpan sebagai **hash** (bcrypt/Argon2id). Password yang bisa di-decrypt berarti ikut bocor jika database dan `APP_KEY` sama-sama bocor. Kolom `password_encrypted` ada untuk memenuhi kebutuhan tugas.
-- File `.env` (berisi `APP_KEY`) **tidak boleh** diunggah ke GitHub. Laravel sudah memasukkannya ke `.gitignore`.
-- Proyek ini dibuat untuk pembelajaran. Tambahkan HTTPS, autentikasi multi-faktor (MFA), dan audit log sebelum dipakai di lingkungan nyata.
-
-## 📚 Referensi
-
-- NIST SP 800-63B, *Digital Identity Guidelines*
-- OWASP ASVS dan Session Management Cheat Sheet
-- Dokumentasi Laravel: [Encryption](https://laravel.com/docs/encryption), [Hashing](https://laravel.com/docs/hashing), [Authentication](https://laravel.com/docs/authentication)
-
-## 👤 Penulis
-
-**Muhammad Tanta Putrama**
-NIM 2024150009
-Mata kuliah Keamanan Sistem Komputer
